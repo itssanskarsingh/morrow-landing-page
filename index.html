@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Morrow — Smart lighting designed around your day.">
+  <title>Morrow — Light That Works With You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#" class="logo">morrow<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+
+      <a href="#pricing" class="nav-btn">Get Morrow ↗</a>
+
+      <!-- Cart Button -->
+      <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+        🛒 <span id="cartCount">0</span>
+      </button>
+
+      <!-- Theme Toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">
+        ☾
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-content">
+        <span class="eyebrow">INTRODUCING MORROW ONE</span>
+        <h1>Light that works <em>with you.</em></h1>
+        <p>
+          A smarter kind of light. Designed to help you focus,
+          unwind and make every moment feel just right.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#pricing" class="btn-primary">Discover Morrow ↗</a>
+          <span class="hero-note">Designed for your everyday.</span>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85"
+          alt="Minimal modern desk lamp"
+        >
+        <span class="image-tag">01 / THE EVERYDAY LAMP</span>
+      </div>
+    </section>
+
+    <!-- Light Simulator -->
+    <section class="simulator section-padding" id="simulator">
+      <div class="container simulator-layout">
+
+        <div class="simulator-content">
+          <span class="eyebrow">YOUR LIGHT, YOUR WAY</span>
+          <h2>Find your <em>perfect glow.</em></h2>
+          <p>Adjust the light to match your mood, focus and everyday moments.</p>
+
+          <div class="control">
+            <label for="brightness">
+              Brightness <span id="brightnessValue">70%</span>
+            </label>
+            <input type="range" id="brightness" min="10" max="100" value="70">
+          </div>
+
+          <div class="control">
+            <label for="temperature">
+              Light warmth <span id="temperatureValue">Warm</span>
+            </label>
+            <input type="range" id="temperature" min="0" max="100" value="30">
+          </div>
+        </div>
+
+        <div class="lamp-preview" id="lampPreview">
+          <div class="lamp-glow" id="lampGlow"></div>
+          <div class="lamp-shade"></div>
+          <div class="lamp-arm"></div>
+          <div class="lamp-base"></div>
+          <span>LIVE LIGHT PREVIEW</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features section-padding" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">MADE FOR YOUR RHYTHM</span>
+          <h2>One lamp. <em>Many moods.</em></h2>
+          <p>Thoughtful technology that makes your everyday better.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01</span>
+            <h3>Focus mode</h3>
+            <p>Clear, balanced light that keeps distractions away.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-number">02</span>
+            <h3>Perfect warmth</h3>
+            <p>Adjust the warmth to match your mood and moment.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-number">03</span>
+            <h3>Smart control</h3>
+            <p>Change brightness with one simple touch.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="story container" id="story">
+      <div class="story-image">
+        <img
+          src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85"
+          alt="Calm and minimal workspace"
+        >
+      </div>
+
+      <div class="story-content">
+        <span class="eyebrow">LESS NOISE. MORE CLARITY.</span>
+        <h2>Your space deserves <em>better light.</em></h2>
+        <p>
+          We believe great design should feel effortless.
+          Morrow brings thoughtful lighting and timeless
+          design together in one beautiful everyday essential.
+        </p>
+        <a href="#pricing" class="text-link">Meet your new desk companion ↗</a>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing section-padding" id="pricing">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">MAKE ROOM FOR BETTER LIGHT</span>
+          <h2>Simple choice. <em>Brighter days.</em></h2>
+          <p>One thoughtful product, made to fit your everyday.</p>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <span class="eyebrow">MORROW ONE</span>
+            <h3>Your everyday upgrade.</h3>
+            <p>Smart lighting. Minimal design. Maximum comfort.</p>
+          </div>
+
+          <div class="price-details">
+            <strong>₹4,999</strong>
+            <button class="btn-primary add-to-cart" id="addToCart">
+              Add to Cart ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <div class="cart-panel" id="cartPanel">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="closeCart" aria-label="Close cart">✕</button>
+      </div>
+
+      <div id="cartItems">
+        <p>Your cart is empty.</p>
+      </div>
+
+      <div class="cart-footer">
+        <h3>Total: ₹<span id="cartTotal">0</span></h3>
+        <button class="btn-primary" id="checkoutBtn">
+          Checkout ↗
+        </button>
+      </div>
+    </div>
+
+    <!-- Testimonials -->
+    <section class="testimonials container">
+      <span class="eyebrow">KIND WORDS</span>
+      <h2>A little light. <em>A big difference.</em></h2>
+
+      <div class="quote-grid">
+        <blockquote>
+          "My desk finally feels like a space I want to spend time in."
+          <cite>— Aanya, Designer</cite>
+        </blockquote>
+
+        <blockquote>
+          "Beautifully simple. The lighting makes late work sessions better."
+          <cite>— Rohan, Developer</cite>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo">morrow<span>.</span></a>
+      <p>Thoughtful light for everyday life.</p>
+      <span>© 2027 Morrow Studio.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
